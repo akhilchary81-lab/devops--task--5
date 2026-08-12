@@ -1,0 +1,5 @@
+#!/bin/bash
+
+echo "Hello from DevOps Team Project"
+echo "Current user: $(whoami)"
+echo "Current date: $(date)"
