@@ -1,0 +1,19 @@
+# Development Guidelines
+
+## Git Workflow
+
+1. Create a feature branch.
+2. Make small changes.
+3. Test the changes.
+4. Use meaningful commit messages.
+5. Push the branch to GitHub.
+6. Create a pull request for review.
+
+## Commit Message Examples
+
+- `feat:` for new functionality
+- `fix:` for bug fixes
+- `docs:` for documentation
+- `test:` for testing
+- `config:` for configuration
+- `chore:` for maintenance
