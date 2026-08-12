@@ -1,0 +1,6 @@
+User Profile Module
+
+Features:
+- Display user information
+- Update profile details
+- Manage user preferences
