@@ -1,4 +1,4 @@
-User Profile Module
+xUser Profile Module
 
 Features:
 - Display user information
