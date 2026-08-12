@@ -1,15 +1,6 @@
-# DevOps Team Project
+## Setup Instructions
 
-This project is created to practice Git, GitHub, Linux, Bash scripting, configuration, and testing.
+### Clone the Repository
 
-## Project Structure
-
-- `docs/` - Documentation
-- `scripts/` - Shell scripts
-- `config/` - Configuration files
-- `src/` - Source code
-- `tests/` - Testing files
-
-## Purpose
-
-The purpose of this project is to understand a basic DevOps project workflow using Git and GitHub.
+```bash
+git clone <repository-url>
