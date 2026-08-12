@@ -1,0 +1,7 @@
+Login Module
+
+Features:
+- User login
+- Username validation
+- Password validation
+- Login success message
