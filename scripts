@@ -2,4 +2,4 @@
 
 echo "Hello from DevOps Team Project"
 echo "Current user: $(whoami)"
-echo "Current date: $(date)"
+echo "Current date: $(date)"x
